@@ -1,1 +1,1 @@
-Sitemap: https://pontarolli.github.io/inso-aulas/sitemap.xml
+Sitemap: https://pontarolli.github.io/inso/sitemap.xml
