@@ -1,0 +1,124 @@
+# Semana 33 — Consciência Negra e o Racismo Digital · Relações Étnico-Raciais e Tecnologia {#sec-s33}
+
+::: {.callout-note title="Nesta semana"}
+- **Aula 65:** Consciência Negra e o Racismo Digital
+- **Aula 66:** Relações Étnico-Raciais e Tecnologia
+:::
+
+## Aula 65 — Consciência Negra e o Racismo Digital
+
+### Objetivos da Aula
+
+- Compreender o significado do **Dia da Consciência Negra**.
+- Analisar o **racismo no ambiente digital**.
+- Refletir sobre **igualdade racial**.
+
+### Dia da Consciência Negra
+
+- **20 de novembro** — memória de **Zumbi dos Palmares**.
+- Dia de reflexão sobre a **luta da população negra**.
+- Reforça a importância da **igualdade racial**.
+
+### Racismo no Brasil
+
+- Racismo **estrutural** e histórico.
+- Herança da **escravidão** e da desigualdade.
+- Presente em **instituições e cultura**.
+
+### Racismo no Digital
+
+- **Ataques** e discurso de ódio nas redes.
+- **Estereótipos** e invisibilidade.
+- **Viés** em algoritmos e sistemas.
+
+### Exemplos
+
+- Comentários racistas em **perfis**.
+- Erros de **reconhecimento facial** com pele escura.
+- **Sub-representação** em conteúdos e na tecnologia.
+
+::: {.callout-note}
+O Dia da Consciência Negra **não é só feriado**: é um convite à **reflexão** e à ação contra o racismo.
+:::
+
+### Cultura Afro-Brasileira
+
+- Contribuições na **música, culinária, religião e língua**.
+- Resistência e **produção cultural**.
+- Valorizar essa herança é **combater** o preconceito.
+
+### Enfrentando o Racismo Digital
+
+- **Denunciar** conteúdo racista.
+- Promover **representatividade**.
+- **Educação antirracista**.
+- Apoiar **políticas de equidade**.
+
+### Resumo da Aula
+
+- A Consciência Negra celebra a **luta e a cultura**.
+- O racismo existe também **no digital**.
+- Combater o racismo é **responsabilidade de todos**.
+
+### Próxima Aula
+
+- **Aula 66:** Relações étnico-raciais e tecnologia.
+
+## Aula 66 — Relações Étnico-Raciais e Tecnologia
+
+### Objetivos da Aula
+
+- Compreender a importância da **educação étnico-racial**.
+- Analisar **representações** na tecnologia.
+- Refletir sobre **equidade** no mundo digital.
+
+### Educação Étnico-Racial
+
+- Prevista em **leis**: 10.639/2003 e 11.645/2008.
+- Torna obrigatório o ensino de **história e cultura afro-brasileira e indígena**.
+- Objetivo: **combater** o racismo e valorizar a diversidade.
+
+### Representação na Tecnologia
+
+- Quem **aparece** nos conteúdos e jogos?
+- Quem tem **voz** na indústria de tecnologia?
+- A **sub-representação** perpetua estereótipos.
+
+### Diversidade na Indústria
+
+- Poucas pessoas **negras e indígenas** na tecnologia.
+- **Barreiras** de acesso e permanência.
+- Necessidade de **políticas inclusivas**.
+
+::: {.callout-note}
+Tecnologia **não é neutra**: quem a constrói decide o que e quem será **representado**.
+:::
+
+### Combate ao Racismo Algorítmico
+
+- **Dados** com diversidade.
+- **Auditoria** de algoritmos.
+- **Equipes** diversas.
+- **Transparência** nos sistemas.
+
+### Cultura Indígena e Digital
+
+- Povos indígenas usam a tecnologia para **resistir**.
+- **Mapeamento** de territórios e defesa de direitos.
+- Produção de **conteúdo próprio**.
+
+### Reflexão
+
+- Que **imagens** de pessoas negras e indígenas você vê?
+- Elas são **diversas** ou **estereotipadas**?
+- Como **ampliar** essas vozes?
+
+### Resumo da Aula
+
+- A educação étnico-racial é **lei** e **necessidade**.
+- A tecnologia **reproduz** desigualdades históricas.
+- Equidade exige **representação** e **dados justos**.
+
+### Próxima Aula
+
+- **Aula 67:** Tecnologia e cultura periférica.

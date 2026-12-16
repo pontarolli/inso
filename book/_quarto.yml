@@ -1,0 +1,78 @@
+project:
+  type: book
+  output-dir: _book
+
+book:
+  title: "INSO"
+  subtitle: "Informática e Sociedade"
+  author: "Ricardo Pasquati Pontarolli"
+  date: "16/12/2026"
+  date-format: "DD/MM/YYYY"
+  site-url: https://pontarolli.github.io/inso/
+  repo-url: https://github.com/pontarolli/inso
+  repo-subdir: book
+  repo-branch: master
+  repo-actions: [issue, source]
+  search: true
+  page-navigation: true
+  chapters:
+    - index.qmd
+    - part: "1º Bimestre — Comunicação, Algoritmos e Inteligência Artificial"
+      chapters:
+        - capitulos/s01.qmd
+        - capitulos/s02.qmd
+        - capitulos/s03.qmd
+        - capitulos/s04.qmd
+        - capitulos/s05.qmd
+        - capitulos/s06.qmd
+        - capitulos/s07.qmd
+        - capitulos/s08.qmd
+        - capitulos/s09.qmd
+        - capitulos/s10.qmd
+    - part: "2º Bimestre — Tecnologia, Trabalho e Sociedade"
+      chapters:
+        - capitulos/s11.qmd
+        - capitulos/s12.qmd
+        - capitulos/s13.qmd
+        - capitulos/s14.qmd
+        - capitulos/s15.qmd
+        - capitulos/s16.qmd
+        - capitulos/s17.qmd
+        - capitulos/s18.qmd
+        - capitulos/s19.qmd
+        - capitulos/s20.qmd
+    - part: "3º Bimestre — Cultura Digital, Fake News e IA Generativa"
+      chapters:
+        - capitulos/s21.qmd
+        - capitulos/s22.qmd
+        - capitulos/s23.qmd
+        - capitulos/s24.qmd
+        - capitulos/s25.qmd
+        - capitulos/s26.qmd
+        - capitulos/s27.qmd
+        - capitulos/s28.qmd
+        - capitulos/s29.qmd
+        - capitulos/s30.qmd
+    - part: "4º Bimestre — Ética, Cidadania e Diversidade na Era Digital"
+      chapters:
+        - capitulos/s31.qmd
+        - capitulos/s32.qmd
+        - capitulos/s33.qmd
+        - capitulos/s34.qmd
+        - capitulos/s35.qmd
+        - capitulos/s36.qmd
+        - capitulos/s37.qmd
+        - capitulos/s38.qmd
+        - capitulos/s39.qmd
+        - capitulos/s40.qmd
+
+format:
+  html:
+    theme:
+      light: cosmo
+      dark: darkly
+    toc: true
+    toc-depth: 3
+    number-sections: false
+
+lang: pt-BR

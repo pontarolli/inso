@@ -1,0 +1,124 @@
+# Semana 26 — Fake News e a Era da Pós-Verdade: Parte 2 · Checagem de Fatos e Verificação de Informação {#sec-s26}
+
+::: {.callout-note title="Nesta semana"}
+- **Aula 51:** Fake News e a Era da Pós-Verdade: Parte 2
+- **Aula 52:** Checagem de Fatos e Verificação de Informação
+:::
+
+## Aula 51 — Fake News e a Era da Pós-Verdade: Parte 2
+
+### Objetivos da Aula
+
+- Analisar **casos concretos** de desinformação.
+- Discutir o papel das **plataformas**.
+- Refletir sobre **responsabilidade** de todos.
+
+### Casos Reais
+
+- Notícias falsas sobre **saúde e vacinas**.
+- Boatos de **violência** que geram pânico.
+- Desinformação **política** em eleições.
+
+### Análise de um Caso
+
+- **Origem:** de onde partiu?
+- **Motivação:** quem lucra com isso?
+- **Canal:** por onde se espalhou?
+- **Efeito:** que consequências trouxe?
+
+### O Papel das Plataformas
+
+- Algoritmos **favorecem** o engajamento.
+- **Moderação** de conteúdo é difícil.
+- Tensão entre **liberdade** e **proteção**.
+
+::: {.callout-note}
+Não existe "só publicar e pronto": cada compartilhamento torna **você** parte da difusão da informação.
+:::
+
+### Combate à Desinformação
+
+- Agências de **checagem**.
+- **Educação midiática** nas escolas.
+- **Regulação** responsável.
+- **Responsabilidade** individual.
+
+### O Cidadão Digital
+
+- **Verificar** antes de compartilhar.
+- Ser **cético** com o que emociona demais.
+- Buscar **fontes** primárias.
+- Reportar **conteúdo falso**.
+
+### Atividade de Análise
+
+- O professor apresenta **manchetes verdadeiras e falsas**.
+- Em duplas, **classifiquem** e justifiquem.
+- Discutam **como** confirmaram.
+
+### Resumo da Aula
+
+- Fake news têm **origem, canal e efeitos** analisáveis.
+- Plataformas e usuários **cocompartilham** a responsabilidade.
+- Combate-se com **checagem e educação**.
+
+### Próxima Aula
+
+- **Aula 52:** Checagem de fatos e verificação de informação.
+
+## Aula 52 — Checagem de Fatos e Verificação de Informação
+
+### Objetivos da Aula
+
+- Desenvolver técnicas de **checagem de fatos**.
+- Conhecer **ferramentas** de verificação.
+- Aplicar o método a **casos práticos**.
+
+### Por que Checar?
+
+- Compartilhar sem checar espalha **desinformação**.
+- Checar protege **você** e os outros.
+- É uma habilidade **cidadã**.
+
+### O Método Básico
+
+- **1.** Quem publicou? É **confiável**?
+- **2.** Quando? A informação é **atual**?
+- **3.** Onde mais isso aparece?
+- **4.** Há **evidências** (fotos, dados)?
+- **5.** Qual o **interesse** de quem publica?
+
+### Sinais de Alerta
+
+- Título **sensacionalista**.
+- **Emoção** exaltada.
+- Sem autor nem **data**.
+- Pedido de **compartilhar rápido**.
+- Erros de **português** e de formatação.
+
+### Ferramentas de Checagem
+
+- **Agências de fact-checking** (ex.: Aos Fatos, Lupa).
+- **Busca reversa de imagem**.
+- Sites oficiais e de **saúde/governo**.
+- **Verificação** de um mesmo dado em várias fontes.
+
+::: {.callout-note}
+Na dúvida, **não compartilhe**. Verificar leva minutos; desinformar pode causar danos duradouros.
+:::
+
+### Prática
+
+- Receba **3 notícias** (uma verdadeira, uma falsa, uma duvidosa).
+- Aplique o **método**.
+- Apresente a **conclusão** com justificativa.
+
+### Resumo da Aula
+
+- Checar é método, não adivinhação.
+- Existem **ferramentas** de verificação.
+- Cidadão digital **verifica** antes de compartilhar.
+
+### Próxima Aula
+
+- **Aula 53:** Tribunal digital — preparação (defesa e acusação).

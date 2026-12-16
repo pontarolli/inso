@@ -1,0 +1,127 @@
+# Semana 31 — Ética no Mundo Digital · Segurança no Mundo Digital {#sec-s31}
+
+::: {.callout-note title="Nesta semana"}
+- **Aula 61:** Ética no Mundo Digital
+- **Aula 62:** Segurança no Mundo Digital
+:::
+
+## Aula 61 — Ética no Mundo Digital
+
+### Objetivos da Aula
+
+- Compreender a **ética** aplicada ao digital.
+- Conhecer **princípios** de conduta online.
+- Refletir sobre **responsabilidade** nas redes.
+
+### Ética e Tecnologia
+
+- Ética é a reflexão sobre **o que é certo**.
+- No digital, envolve **como agimos** com a tecnologia.
+- Não há "terra sem lei" na internet.
+
+### Princípios de Conduta
+
+- **Respeito** às pessoas.
+- **Honestidade** e transparência.
+- **Responsabilidade** pelos atos.
+- **Empatia** digital.
+
+### Netiqueta
+
+- Tratar as pessoas **com respeito** online.
+- Não escrever nada que não diria **pessoalmente**.
+- Cuidar do **tom** das mensagens (sem agressividade).
+
+### Liberdade x Responsabilidade
+
+- A liberdade de expressão tem **limites**.
+- Ofensas, ameaças e **discurso de ódio** não são liberdade.
+- Cada post tem **consequências**.
+
+::: {.callout-note}
+Na internet, o que se escreve **permanece**: a ética digital começa por pensar antes de publicar.
+:::
+
+### Pegada Digital
+
+- Todo rastro que deixamos **online**.
+- Redes sociais, buscas, comentários.
+- Pode afetar **estudos, emprego e reputação**.
+
+### Práticas Éticas
+
+- **Pedir autorização** antes de publicar sobre outros.
+- Citar **fontes**.
+- Não compartilhar conteúdo **sensível**.
+- **Denunciar** violências.
+
+### Resumo da Aula
+
+- A ética vale também **no digital**.
+- Liberdade exige **responsabilidade**.
+- A **pegada digital** é permanente.
+
+### Próxima Aula
+
+- **Aula 62:** Segurança no mundo digital.
+
+## Aula 62 — Segurança no Mundo Digital
+
+### Objetivos da Aula
+
+- Compreender os **riscos** digitais.
+- Conhecer **boas práticas** de segurança.
+- Proteger **dados** e **privacidade**.
+
+### Riscos Digitais
+
+- **Golpes** e fraudes online.
+- **Vazamento** de dados.
+- **Roubo** de contas e identidade.
+- **Malware** (vírus) e links falsos.
+
+### Engenharia Social
+
+- Manipulação para **enganar** a vítima.
+- Ex.: e-mails e mensagens **falsas**.
+- Explora **confiança e pressa**, não falhas técnicas.
+
+### Boas Práticas
+
+- **Senhas** fortes e diferentes por conta.
+- **Autenticação em dois fatores**.
+- Não clicar em **links suspeitos**.
+- Manter **sistemas atualizados**.
+
+::: {.callout-note}
+A segurança digital depende mais de **hábitos** do que de ferramentas: o elo mais fraco costuma ser o usuário.
+:::
+
+### Proteção de Dados
+
+- Cuidar dos **dados pessoais**.
+- Ler **políticas de privacidade**.
+- Configurar **privacidade** nas redes.
+- Desconfiar de **pedidos de dados**.
+
+### LGPD
+
+- Lei Geral de **Proteção de Dados** (Brasil).
+- Define **direitos** sobre nossos dados.
+- Obriga empresas a **protegerem** informações.
+
+### Em Sala (Laboratório)
+
+- Configurar **autenticação em dois fatores**.
+- Criar uma **senha forte**.
+- Reconhecer um **e-mail falso**.
+
+### Resumo da Aula
+
+- Há riscos reais no **mundo digital**.
+- **Hábitos** protegem mais que ferramentas.
+- A **LGPD** garante direitos sobre dados.
+
+### Próxima Aula
+
+- **Aula 63:** Cidadania digital e política.

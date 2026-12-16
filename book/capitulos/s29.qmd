@@ -1,0 +1,125 @@
+# Semana 29 — ChatGPT: Funções e Aplicações · IA Generativa: Riscos e Limitações {#sec-s29}
+
+::: {.callout-note title="Nesta semana"}
+- **Aula 57:** ChatGPT: Funções e Aplicações
+- **Aula 58:** IA Generativa: Riscos e Limitações
+:::
+
+## Aula 57 — ChatGPT: Funções e Aplicações
+
+### Objetivos da Aula
+
+- Conhecer **aplicações** do ChatGPT.
+- Aprender a escrever bons **prompts**.
+- Refletir sobre **uso responsável** nos estudos.
+
+### Aplicações no Estudo
+
+- **Explicar** conceitos difíceis.
+- **Resumir** textos longos.
+- **Gerar** perguntas e exercícios.
+- **Revisar** textos.
+
+### Aplicações no Cotidiano
+
+- **Tradução** e escrita.
+- **Receitas, roteiros e planejamento**.
+- **Programação** e resolução de problemas.
+
+### O que é um Prompt?
+
+- É o **comando** dado à IA.
+- Um bom prompt é **claro e específico**.
+- Define **contexto, formato e objetivo**.
+
+### Como Escrever Bons Prompts
+
+- Explique **o contexto**.
+- Peça **formato** específico (lista, tabela).
+- Informe o **público-alvo**.
+- Divida tarefas **complexas** em partes.
+
+::: {.callout-note}
+A IA devolve o que você pede: **prompt** ruim, resposta ruim. Saber perguntar é uma **habilidade**.
+:::
+
+### Uso Responsável
+
+- **Não** entregar texto da IA como seu.
+- **Verificar** informações importantes.
+- Citar quando usar **apoio** da ferramenta.
+- Manter o **próprio pensamento** ativo.
+
+### Prática
+
+- Escreva **três prompts** para estudar um tema.
+- Compare as respostas.
+- Avalie a **qualidade** e o que melhorar.
+
+### Resumo da Aula
+
+- O ChatGPT tem **muitas aplicações**.
+- Bons **prompts** geram boas respostas.
+- O uso responsável exige **verificação e autoria**.
+
+### Próxima Aula
+
+- **Aula 58:** IA generativa — riscos e limitações.
+
+## Aula 58 — IA Generativa: Riscos e Limitações
+
+### Objetivos da Aula
+
+- Reconhecer os **riscos** da IA generativa.
+- Entender suas **limitações**.
+- Refletir sobre **uso ético**.
+
+### Alucinações
+
+- A IA pode **inventar** informações.
+- Apresenta dados falsos com **segurança**.
+- "Alucinação" = resposta **plausível, mas errada**.
+
+### Falta de Fontes
+
+- Muitas vezes não informa a **origem**.
+- Dificulta **verificar** a resposta.
+- Pode citar fontes que **não existem**.
+
+### Viés e Preconceito
+
+- Reproduz **preconceitos** dos dados de treino.
+- Pode reforçar **estereótipos**.
+- Exige uso crítico e revisão humana.
+
+::: {.callout-note}
+Confie **verificando**: toda informação relevante da IA precisa ser **checada** em fontes confiáveis.
+:::
+
+### Privacidade
+
+- Não fornecer **dados pessoais** ou sensíveis.
+- Conversas podem ser **usadas** para treinamento.
+- Atenção ao **sigilo** de informações.
+
+### Ética e Autoria
+
+- **Plágio** e autenticidade.
+- Uso em **trabalhos escolares**.
+- **Direitos autorais** de conteúdos gerados.
+
+### Limitações Técnicas
+
+- Não conhece **eventos recentes**.
+- Não tem **consciência**.
+- Não **compreende** como humanos.
+
+### Resumo da Aula
+
+- A IA generativa **alucina** e **não cita fontes**.
+- Reproduz **vieses** e deve ter uso **responsável**.
+- Verificar é **obrigatório**.
+
+### Próxima Aula
+
+- **Aula 59:** Síntese e revisão do 3º bimestre.

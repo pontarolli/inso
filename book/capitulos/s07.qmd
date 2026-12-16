@@ -1,0 +1,133 @@
+# Semana 07 — Ética e IA: Questões Contemporâneas · Laboratório: Pesquisa sobre Algoritmos e IA (1) {#sec-s07}
+
+::: {.callout-note title="Nesta semana"}
+- **Aula 13:** Ética e IA: Questões Contemporâneas
+- **Aula 14:** Laboratório: Pesquisa sobre Algoritmos e IA (1)
+:::
+
+## Aula 13 — Ética e IA: Questões Contemporâneas
+
+### Objetivos da Aula
+
+- Compreender o que é **ética**.
+- Identificar **dilemas éticos** no uso da IA.
+- Refletir sobre **responsabilidade** e **viés**.
+
+### O que é Ética?
+
+- Reflexão sobre **o que é certo e errado**.
+- Orienta a **convivência** e as decisões.
+- Muda conforme época, cultura e contexto — por isso exige **diálogo**.
+
+### Questões Éticas da IA
+
+- **Viés:** a IA reproduz preconceitos dos dados?
+- **Privacidade:** quem usa nossos dados e como?
+- **Transparência:** sabemos como a IA decide?
+- **Responsabilidade:** a quem culpar por um erro?
+
+### Viés Algorítmico
+
+- Se os **dados** têm preconceito, a IA o repete.
+- Exemplos: seleção de currículos, crédito, policiamento.
+- Resultado: **discriminação** automatizada.
+
+### Transparência e Explicabilidade
+
+- Muitos sistemas são **caixas-pretas**.
+- Sem entender a decisão, não dá para **contestá-la**.
+- Direito à **explicação** de decisões automáticas.
+
+### Responsabilidade
+
+- Quem responde quando a IA causa dano?
+- Programador? Empresa? Usuário?
+- Ética exige **responsabilização** clara.
+
+::: {.callout-note}
+Tecnologia sem ética pode **ampliar injustiças** em grande escala — o debate ético não é opcional.
+:::
+
+### Desafios para o Futuro
+
+- Regulamentação e **leis** para a IA.
+- **Educação digital** para todos.
+- Uso **responsável** e centrado nas pessoas.
+
+### Resumo da Aula
+
+- Ética avalia **o que é certo e justo**.
+- A IA levanta dilemas de **viés, privacidade e responsabilidade**.
+- Precisamos de **regras, transparência e educação**.
+
+### Atividade Rápida
+
+- Descreva **um dilema ético** envolvendo IA.
+- Quem deveria ser **responsável** nele? Justifique.
+
+### Referências
+
+- GIDDENS, A.; SUTTON, P. W. *Sociologia*. 6. ed. Porto Alegre: Penso, 2012.
+- CHICARINO, T. S. *Educação em direitos humanos*. Pearson, 2016.
+
+### Próxima Aula
+
+- **Aula 14:** Laboratório — pesquisa sobre algoritmos e IA (1).
+
+## Aula 14 — Laboratório: Pesquisa sobre Algoritmos e IA (1)
+
+### Objetivos da Aula
+
+- **Pesquisar** em fontes confiáveis sobre algoritmos e IA.
+- Organizar informações e **referências**.
+- Iniciar a **produção** do trabalho em grupo.
+
+### Aula de Hoje
+
+- Aula **prática no laboratório de informática**.
+- Pesquisa em grupos sobre **algoritmos e IA**.
+- Preparação do material para **apresentação**.
+
+### Definindo o Tema
+
+- Escolha **um aspecto** dos algoritmos e IA.
+- Exemplos: bolhas, viés, privacidade, trabalho, IA na saúde.
+- O tema deve ser **específico** e **investigável**.
+
+### Buscando Fontes Confiáveis
+
+- Sites de **universidades**, órgãos oficiais e revistas científicas.
+- Comparar a **mesma informação** em mais de uma fonte.
+- Registrar **autor, data e endereço** da fonte.
+
+### O que Evitar
+
+- Sites sem autoria nem data.
+- Informação só de **redes sociais**.
+- Dados sem **origem** comprovada.
+
+::: {.callout-note}
+Uma boa pesquisa **cita a fonte**: sem referência, não há credibilidade.
+:::
+
+### Organização do Grupo
+
+- Definir **papéis**: pesquisa, redação, apresentação, tempo.
+- Combinar **prazos internos**.
+- Registrar as decisões para a próxima aula.
+
+### Produto da Aula
+
+- Tema **definido**.
+- Ao menos **três fontes** confiáveis anotadas.
+- Um **esboço** do que será apresentado.
+
+### Resumo da Aula
+
+- Pesquisar exige **fontes confiáveis**.
+- O tema precisa ser **específico**.
+- O grupo organiza **papéis e prazos**.
+
+### Próxima Aula
+
+- **Aula 15:** Laboratório — pesquisa sobre algoritmos e IA (2).

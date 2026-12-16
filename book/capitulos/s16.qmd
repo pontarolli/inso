@@ -1,0 +1,118 @@
+# Semana 16 — Atividade Escrita: Trabalho e Tecnologia · Indústria 4.0: Parte 1 {#sec-s16}
+
+::: {.callout-note title="Nesta semana"}
+- **Aula 31:** Atividade Escrita: Trabalho e Tecnologia
+- **Aula 32:** Indústria 4.0: Parte 1
+:::
+
+## Aula 31 — Atividade Escrita: Trabalho e Tecnologia
+
+### Objetivos da Aula
+
+- **Sintetizar** o que foi aprendido sobre trabalho e tecnologia.
+- Desenvolver a **escrita argumentativa**.
+- Refletir sobre **mudanças no cotidiano**.
+
+### Proposta da Atividade
+
+- Produção de **texto argumentativo**.
+- Tema: **"Mudanças no cotidiano e a uberização do trabalho"**.
+- Individual e **avaliativo**.
+
+### Estrutura do Texto
+
+- **Introdução:** apresente o tema e sua tese.
+- **Desenvolvimento:** argumentos + exemplos (2 ou 3 parágrafos).
+- **Conclusão:** retome a tese e proponha uma reflexão.
+
+### O que Será Avaliado
+
+- **Clareza** e organização das ideias.
+- Uso de **conceitos** estudados.
+- **Argumentação** com exemplos.
+- **Norma** da língua portuguesa.
+
+### Banco de Conceitos
+
+- Uberização · plataformização · precarização.
+- Gestão algorítmica.
+- Sociedade do cansaço · cultura 24/7.
+- Direitos trabalhistas · desconexão.
+
+::: {.callout-note}
+Argumentar é **defender uma ideia** com **razões** — não basta dar opinião sem justificar.
+:::
+
+### Dicas de Escrita
+
+- Uma ideia por **parágrafo**.
+- Evite **gírias** e repetições.
+- Use **conectivos** (portanto, além disso, porém).
+- Releia e **revise** o texto.
+
+### Resumo da Aula
+
+- A atividade **integra** os temas do bimestre.
+- Exige **argumentação** estruturada.
+- É uma oportunidade de **reflexão escrita**.
+
+### Próxima Aula
+
+- **Aula 32:** Indústria 4.0 — Parte 1.
+
+## Aula 32 — Indústria 4.0: Parte 1
+
+### Objetivos da Aula
+
+- Compreender o que é a **Indústria 4.0**.
+- Conhecer as **revoluções industriais**.
+- Identificar as **tecnologias habilitadoras**.
+
+### As Revoluções Industriais
+
+| Revolução | Marco |
+|———--|——-|
+| 1ª | Máquina a vapor e mecanização |
+| 2ª | Eletricidade e produção em massa |
+| 3ª | Informática e automação |
+| 4ª | Sistemas ciberfísicos e internet |
+
+### O que é a Indústria 4.0?
+
+- Integração de **máquinas, dados e pessoas**.
+- Fábricas **inteligentes** e conectadas.
+- Produção **flexível** e personalizada.
+
+### Tecnologias Habilitadoras
+
+- **Internet das Coisas (IoT)**.
+- **Big Data** e análise de dados.
+- **Inteligência Artificial**.
+- **Computação em nuvem**.
+- **Robótica** e impressão 3D.
+
+### Sistemas Ciberfísicos
+
+- Máquinas que **comunicam entre si**.
+- Sensores coletam dados em **tempo real**.
+- Decisões **automatizadas** na linha de produção.
+
+::: {.callout-note}
+A Indústria 4.0 **não é só fábrica**: ela conecta produção, dados e serviços em um só sistema.
+:::
+
+### Exemplos Práticos
+
+- Manutenção **preditiva** de máquinas.
+- Rastreamento de produtos **do início ao fim**.
+- Personalização em **massa**.
+
+### Resumo da Aula
+
+- A Indústria 4.0 é a **4ª revolução** industrial.
+- Baseia-se em **conectividade e dados**.
+- Tecnologias-chave: IoT, IA, nuvem e robótica.
+
+### Próxima Aula
+
+- **Aula 33:** Indústria 4.0 — Parte 2.

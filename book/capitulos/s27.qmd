@@ -1,0 +1,129 @@
+# Semana 27 — Tribunal Digital: Preparação (Defesa e Acusação) · Tribunal Digital: Júri e Apresentação {#sec-s27}
+
+::: {.callout-note title="Nesta semana"}
+- **Aula 53:** Tribunal Digital: Preparação (Defesa e Acusação)
+- **Aula 54:** Tribunal Digital: Júri e Apresentação
+:::
+
+## Aula 53 — Tribunal Digital: Preparação (Defesa e Acusação)
+
+### Objetivos da Aula
+
+- **Preparar** as equipes para o júri.
+- Estruturar **argumentos** de defesa e acusação.
+- Organizar **réplicas e tréplicas**.
+
+### O Formato do Júri
+
+- **Acusação** apresenta seus argumentos.
+- **Defesa** responde e apresenta os seus.
+- **Réplica** e **tréplica**.
+- **Júri** delibera ao final.
+
+### Definindo os Papéis
+
+- Grupo **acusação**.
+- Grupo **defesa**.
+- **Júri** e **juiz/moderador**.
+- **Roteiro** de falas.
+
+### Estrutura do Argumento
+
+- **Tese** clara.
+- **Fundamentação** com dados.
+- **Exemplos** concretos.
+- **Refutação** dos argumentos contrários.
+
+### Preparando a Réplica
+
+- **Ouvir** o argumento do outro lado.
+- Identificar **pontos fracos**.
+- Responder com **dados**, sem ataques pessoais.
+
+::: {.callout-note}
+Debater é **convencer pela razão**, não pela força da voz. Respeito e dados valem mais que emoção vazia.
+:::
+
+### Regras e Ética
+
+- Nada de **agressão pessoal**.
+- Cada fala tem **tempo** definido.
+- O **juiz** garante a ordem.
+- A decisão do júri deve ser **justificada**.
+
+### Ensaio Geral
+
+- Simulação completa do **júri**.
+- Ajuste de **tempo** e clareza.
+- Correção de **últimos detalhes**.
+
+### Resumo da Aula
+
+- Preparamos **acusação e defesa**.
+- Argumentos precisam de **dados e refutação**.
+- O júri exige **respeito** e organização.
+
+### Próxima Aula
+
+- **Aula 54:** Tribunal digital — júri e apresentação.
+
+## Aula 54 — Tribunal Digital: Júri e Apresentação
+
+### Objetivos da Aula
+
+- Realizar o **tribunal digital**.
+- Exercitar **argumentação** e escuta.
+- Refletir sobre **IA e sociedade**.
+
+### Roteiro do Júri
+
+1. Abertura pelo **juiz**.
+2. **Acusação** apresenta.
+3. **Defesa** apresenta.
+4. **Réplica** e **tréplica**.
+5. **Deliberação** do júri.
+6. **Sentença** justificada.
+
+### Abertura
+
+- O **juiz** apresenta o tema e as regras.
+- Lembrar o **tempo** de cada fala.
+- Reforçar o **respeito** entre as partes.
+
+### Acusação
+
+- Apresenta os **riscos** da IA.
+- Usa **dados e exemplos**.
+- Fundamenta a condenação.
+
+### Defesa
+
+- Apresenta os **benefícios** da IA.
+- Refuta os argumentos da acusação.
+- Propõe uso **responsável**.
+
+::: {.callout-note}
+No tribunal digital, o objetivo é **pensar o tema em profundidade** — a decisão final importa menos que os argumentos.
+:::
+
+### Deliberação do Júri
+
+- **Ouvir** os dois lados.
+- Pesar **argumentos e evidências**.
+- Decidir com **justificativa**.
+
+### Sentença
+
+- Leitura da **decisão**.
+- Explicação das **razões**.
+- Reflexão coletiva sobre o tema.
+
+### Resumo da Aula
+
+- O tribunal digital **debate** IA e sociedade.
+- Acusação e defesa usam **argumentos**.
+- O júri decide com **justificativa**.
+
+### Próxima Aula
+
+- **Aula 55:** Devolutiva do tribunal digital.

@@ -1,0 +1,133 @@
+# Semana 38 — Empreendedorismo e Inovação Social · Revisão Geral do Curso: Parte 1 {#sec-s38}
+
+::: {.callout-note title="Nesta semana"}
+- **Aula 75:** Empreendedorismo e Inovação Social
+- **Aula 76:** Revisão Geral do Curso: Parte 1
+:::
+
+## Aula 75 — Empreendedorismo e Inovação Social
+
+### Objetivos da Aula
+
+- Compreender **empreendedorismo** e **inovação social**.
+- Relacionar tecnologia e **transformação social**.
+- Refletir sobre **impacto** dos projetos.
+
+### O que é Empreendedorismo?
+
+- Capacidade de **identificar problemas** e criar **soluções**.
+- Envolve risco, criatividade e **iniciativa**.
+- Não é só abrir empresa: é **realizar** ideias.
+
+### Inovação Social
+
+- Soluções que **melhoram a vida** das pessoas.
+- Foco no **impacto social**, não só no lucro.
+- Envolve **comunidades** e **coletivos**.
+
+### Tecnologia e Impacto Social
+
+- **Aplicativos** que resolvem problemas locais.
+- Plataformas de **educação, saúde e mobilidade**.
+- Tecnologia como **ferramenta de mudança**.
+
+### Exemplos
+
+- Projetos de **inclusão digital** em periferias.
+- Tecnologias **assistivas** de baixo custo.
+- Plataformas de **apoio a comunidades**.
+
+::: {.callout-note}
+Inovar socialmente é **resolver problemas reais** — o valor está no **impacto** na vida das pessoas.
+:::
+
+### Competências
+
+- **Empatia** para entender o problema.
+- **Criatividade** para propor soluções.
+- **Colaboração** e liderança.
+- **Resiliência** diante de erros.
+
+### Do Problema à Solução
+
+- **1.** Identificar um problema real.
+- **2.** Estudar o contexto.
+- **3.** Propor e testar soluções.
+- **4.** Avaliar o **impacto**.
+
+### Reflexão
+
+- Que **problema** você gostaria de resolver?
+- Como a tecnologia **ajudaria**?
+- Que **impacto** isso teria na comunidade?
+
+### Resumo da Aula
+
+- Empreender é **realizar ideias**.
+- Inovação social busca **impacto**.
+- A tecnologia é ferramenta de **transformação**.
+
+### Próxima Aula
+
+- **Aula 76:** Revisão geral do curso — Parte 1.
+
+## Aula 76 — Revisão Geral do Curso: Parte 1
+
+### Objetivos da Aula
+
+- **Revisar** os grandes temas do ano.
+- Conectar **teoria e cotidiano**.
+- Preparar para a avaliação e a recuperação.
+
+### Panorama do Ano
+
+- Tecnologia e sociedade.
+- Comunicação e algoritmos.
+- Trabalho e Indústria 4.0.
+- Cultura digital, mídias e IA.
+- Ética, cidadania e diversidade.
+
+### Bloco 1: Tecnologia e Sociedade
+
+- Tecnologia é **construção social**.
+- Relação de **mão dupla**.
+- **Sociedade da Informação** e exclusão digital.
+
+### Bloco 2: Algoritmos e IA
+
+- Algoritmos **influenciam** decisões.
+- **Filtros-bolha** e câmaras de eco.
+- IA aprende com **dados**; tem **vieses**.
+
+### Bloco 3: Comunicação e Mídias
+
+- Da fala à **internet**.
+- Comunicação **em rede**.
+- **TikTok**, vídeos curtos e atenção.
+
+### Bloco 4: Trabalho
+
+- **Uberização** e plataformização.
+- **Precarização** e gestão algorítmica.
+- **Indústria 4.0** e novas competências.
+
+::: {.callout-note}
+Revisar é **reconstruir o percurso**: entender como os temas se **conectam** ao longo do ano.
+:::
+
+### Como Revisar
+
+- Releia os **resumos** das aulas.
+- Faça **esquemas** e mapas mentais.
+- Explique os temas com **suas palavras**.
+- Anote **dúvidas** para a próxima aula.
+
+### Resumo da Aula
+
+- Retomamos os **grandes temas** do ano.
+- Vimos como eles se **relacionam**.
+- Organizamos a **revisão final**.
+
+### Próxima Aula
+
+- **Aula 77:** Revisão geral do curso — Parte 2.

@@ -1,0 +1,131 @@
+# Semana 32 — Cidadania Digital e Política · Direitos Humanos e Tecnologia {#sec-s32}
+
+::: {.callout-note title="Nesta semana"}
+- **Aula 63:** Cidadania Digital e Política
+- **Aula 64:** Direitos Humanos e Tecnologia
+:::
+
+## Aula 63 — Cidadania Digital e Política
+
+### Objetivos da Aula
+
+- Compreender o que é **cidadania digital**.
+- Entender o papel das redes na **política**.
+- Refletir sobre **participação** e **democracia**.
+
+### O que é Cidadania?
+
+- Conjunto de **direitos e deveres** de quem vive em sociedade.
+- Envolve **participação** na vida pública.
+- Hoje também se exerce **online**.
+
+### Cidadania Digital
+
+- Usar a tecnologia de forma **responsável**.
+- **Participar**, **reivindicar** e **colaborar**.
+- Conhecer **direitos** e **deveres** no ambiente digital.
+
+### Redes e Participação Política
+
+- **Mobilizações** e campanhas online.
+- **Petições** e abaixo-assinados digitais.
+- Debate público nas **redes sociais**.
+
+### Oportunidades
+
+- Maior **alcance** das causas.
+- **Organização** rápida de grupos.
+- **Voz** para mais pessoas.
+
+### Riscos
+
+- **Desinformação** política.
+- **Manipulação** e robôs.
+- Polarização e **discurso de ódio**.
+
+::: {.callout-note}
+Cidadania digital é **participar com informação**: a mesma rede que mobiliza também pode manipular.
+:::
+
+### Democracia e Tecnologia
+
+- A tecnologia pode **fortalecer** ou **enfraquecer** a democracia.
+- Depende do **uso** e da **regulação**.
+- Educação política é **essencial**.
+
+### Reflexão
+
+- Como você se informa **politicamente**?
+- Você confia nas informações que circulam?
+- Como participar de forma **consciente**?
+
+### Resumo da Aula
+
+- Cidadania digital é **participar com responsabilidade**.
+- As redes **ampliam** e **arriscam** a política.
+- Democracia exige **informação de qualidade**.
+
+### Próxima Aula
+
+- **Aula 64:** Direitos humanos e tecnologia.
+
+## Aula 64 — Direitos Humanos e Tecnologia
+
+### Objetivos da Aula
+
+- Compreender o que são **direitos humanos**.
+- Relacionar tecnologia e **direitos**.
+- Refletir sobre **proteção** no ambiente digital.
+
+### O que são Direitos Humanos?
+
+- Direitos **básicos** de todas as pessoas.
+- Independem de origem, etnia, gênero ou religião.
+- Garantem **dignidade** e liberdade.
+
+### Direitos e Tecnologia
+
+- A tecnologia pode **garantir** direitos (acesso à informação).
+- Também pode **violá-los** (vigilância, discriminação).
+- Precisam ser **protegidos** no ambiente digital.
+
+### Direitos no Mundo Digital
+
+- **Privacidade** e proteção de dados.
+- **Liberdade** de expressão.
+- **Acesso** à informação e à internet.
+- **Não discriminação**.
+
+### Riscos aos Direitos
+
+- **Vigilância** e monitoramento.
+- **Viés** em decisões automatizadas.
+- **Exclusão** digital.
+- Desinformação que **manipula** escolhas.
+
+::: {.callout-note}
+Ter direito **no papel** não basta: é preciso garantir que esses direitos valham também **no ambiente digital**.
+:::
+
+### Educação em Direitos Humanos
+
+- Conhecer os **próprios direitos**.
+- Respeitar os direitos **dos outros**.
+- Reconhecer e **denunciar** violações.
+- Promover a **igualdade**.
+
+### Tecnologia a Serviço dos Direitos
+
+- Ferramentas de **acessibilidade**.
+- Plataformas de **denúncia**.
+- Acesso a **serviços públicos** digitais.
+
+### Resumo da Aula
+
+- Direitos humanos valem **também no digital**.
+- A tecnologia pode **proteger** ou **violar** direitos.
+- Conhecer e defender direitos é **cidadania**.
+
+### Próxima Aula
+
+- **Aula 65:** Consciência Negra e o racismo digital.

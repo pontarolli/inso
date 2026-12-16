@@ -1,0 +1,127 @@
+# Semana 13 — Hiperconexão e Bem-Estar Digital · Transformações no Mundo do Trabalho {#sec-s13}
+
+::: {.callout-note title="Nesta semana"}
+- **Aula 25:** Hiperconexão e Bem-Estar Digital
+- **Aula 26:** Transformações no Mundo do Trabalho
+:::
+
+## Aula 25 — Hiperconexão e Bem-Estar Digital
+
+### Objetivos da Aula
+
+- Definir **hiperconexão**.
+- Reconhecer impactos na **saúde** e no **bem-estar**.
+- Construir hábitos de **uso saudável** da tecnologia.
+
+### O que é Hiperconexão?
+
+- Estado de estar **sempre conectado**.
+- Múltiplos dispositivos e notificações constantes.
+- Dificuldade de **desligar** das redes.
+
+### Impactos no Corpo e na Mente
+
+- Problemas de **sono**.
+- Cansaço visual e dores posturais.
+- **Ansiedade** e dificuldade de concentração.
+
+### Multitarefa: um Mito
+
+- O cérebro **não faz várias tarefas** de verdade.
+- Ele **alterna** rapidamente — e perde eficiência.
+- Resultado: menos **foco** e mais erros.
+
+### Bem-Estar Digital
+
+- Conjunto de **hábitos** para usar a tecnologia de forma saudável.
+- Não é **abandonar** a tecnologia, mas usá-la **conscientemente**.
+- Envolve **tempo, atenção e propósito**.
+
+::: {.callout-note}
+Bem-estar digital é **autonomia**: você decide **quando** e **por quê** usar cada tecnologia.
+:::
+
+### Hábitos Saudáveis
+
+- Estabelecer **pausas** e limites de tempo.
+- Manter o celular **longe** na hora de dormir e estudar.
+- Fazer **detox digital** de vez em quando.
+- Priorizar **relações presenciais**.
+
+### Planejando o Equilíbrio
+
+- **Tempo** de tela planejado.
+- **Zonas** livres de telas (estudo, refeições).
+- **Substituir** rolagem por atividades prazerosas.
+
+### Resumo da Aula
+
+- Hiperconexão **cansa** e dispersa.
+- Multitarefa é um **mito**.
+- Bem-estar digital é uma escolha **consciente**.
+
+### Próxima Aula
+
+- **Aula 26:** Transformações no mundo do trabalho.
+
+## Aula 26 — Transformações no Mundo do Trabalho
+
+### Objetivos da Aula
+
+- Compreender como a **tecnologia transforma o trabalho**.
+- Conhecer **formas antigas e novas** de trabalhar.
+- Refletir sobre **direitos e condições** de trabalho.
+
+### O Trabalho ao Longo do Tempo
+
+- Sociedade **agrícola:** trabalho no campo.
+- Revolução **industrial:** fábricas e operários.
+- Sociedade da **informação:** serviços e conhecimento.
+
+### O Que a Tecnologia Muda
+
+- Cria **novas profissões** e elimina outras.
+- Automatiza tarefas **repetitivas**.
+- Exige **novas habilidades** (digitais).
+
+### Trabalho e Automação
+
+- Máquinas e robôs assumem tarefas **rotineiras**.
+- Cresce a demanda por **criatividade** e análise.
+- Aprendizado **contínuo** vira necessidade.
+
+### Novas Formas de Trabalho
+
+- **Remoto** e híbrido.
+- Trabalho por **aplicativos e plataformas**.
+- **Freelancer** e empreendedorismo digital.
+
+### Antigas x Novas Formas
+
+| Antes | Agora |
+|——-|——-|
+| Carteira, horário fixo | Contratos flexíveis |
+| Local fixo | Trabalho remoto |
+| Uma carreira | Vários trabalhos |
+| Chefia direta | Mediação por algoritmo |
+
+::: {.callout-note}
+Nem toda mudança é progresso: é preciso avaliar se **direitos e proteções** acompanham as novas formas de trabalho.
+:::
+
+### Direitos em Jogo
+
+- Salário, jornada e **descanso**.
+- **Segurança** e saúde do trabalhador.
+- Proteção social (previdência, auxílio).
+- **Representação** coletiva.
+
+### Resumo da Aula
+
+- A tecnologia **recria** o mundo do trabalho.
+- Surgem novas profissões e novas formas de contratar.
+- Direitos e proteções precisam **acompanhar**.
+
+### Próxima Aula
+
+- **Aula 27:** Uberização e plataformização do trabalho.

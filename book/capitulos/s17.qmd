@@ -1,0 +1,124 @@
+# Semana 17 — Indústria 4.0: Parte 2 · A Sociedade em Redes {#sec-s17}
+
+::: {.callout-note title="Nesta semana"}
+- **Aula 33:** Indústria 4.0: Parte 2
+- **Aula 34:** A Sociedade em Redes
+:::
+
+## Aula 33 — Indústria 4.0: Parte 2
+
+### Objetivos da Aula
+
+- Analisar **impactos sociais** da Indústria 4.0.
+- Discutir **emprego e qualificação**.
+- Refletir sobre **desafios** e **oportunidades**.
+
+### Impactos no Trabalho
+
+- Automação elimina tarefas **repetitivas**.
+- Cria funções ligadas a **dados e tecnologia**.
+- Exige **requalificação** constante.
+
+### Novas Competências
+
+- Pensamento **analítico** e resolução de problemas.
+- **Programação** e uso de dados.
+- Trabalho **colaborativo** e multidisciplinar.
+- **Aprendizado contínuo**.
+
+### Oportunidades
+
+- Aumento de **produtividade**.
+- Empregos **especializados**.
+- Melhoria da **qualidade** e da segurança.
+
+### Desafios
+
+- Desigualdade de **acesso** à tecnologia.
+- Risco de **desemprego** estrutural.
+- Necessidade de **políticas** de qualificação.
+
+::: {.callout-note}
+O impacto da Indústria 4.0 depende de **escolhas sociais**: com ou sem investimento em educação e inclusão.
+:::
+
+### Indústria 4.0 no Brasil
+
+- Avanço **desigual** entre setores e regiões.
+- Importância da **formação técnica**.
+- Papel das instituições (como o IFSP) na **qualificação**.
+
+### Conexão com o Curso Técnico
+
+- Redes de Computadores são a **base** da fábrica conectada.
+- IoT, nuvem e segurança são **áreas em alta**.
+- Profissional de redes atua nesse **ecossistema**.
+
+### Resumo da Aula
+
+- A Indústria 4.0 **transforma** o trabalho e a economia.
+- Exige **novas competências**.
+- Seus efeitos dependem de **escolhas sociais**.
+
+### Próxima Aula
+
+- **Aula 34:** A sociedade em redes.
+
+## Aula 34 — A Sociedade em Redes
+
+### Objetivos da Aula
+
+- Compreender o conceito de **sociedade em rede**.
+- Conhecer as ideias de **Manuel Castells**.
+- Refletir sobre **redes sociais** e socialização.
+
+### Sociedade em Rede
+
+- Conceito central do sociólogo **Manuel Castells**.
+- As **redes** organizam a economia, a cultura e o poder.
+- A informação circula de forma **descentralizada**.
+
+### Características
+
+- **Conectividade** permanente.
+- **Fluxos** de informação globais.
+- **Flexibilidade** das estruturas sociais.
+- Tempo e espaço **reorganizados**.
+
+### Redes e Socialização
+
+- Novas formas de fazer **amizade** e conviver.
+- Comunidades **online** e interesses comuns.
+- Laços fracos e fortes **ao mesmo tempo**.
+
+### Redes Sociais Digitais
+
+- **Plataformas** de interação social.
+- Conteúdo gerado pelos **próprios usuários**.
+- Alcance **global** e instantâneo.
+
+::: {.callout-note}
+Estar em rede **amplia** possibilidades, mas não substitui o valor das relações **presenciais**.
+:::
+
+### Desafios da Sociedade em Rede
+
+- **Exclusão** de quem está fora da rede.
+- **Desinformação** e polarização.
+- **Vigilância** e perda de privacidade.
+
+### Oportunidades
+
+- Mobilização social e **cidadania**.
+- Acesso à **educação** e cultura.
+- Novas formas de **trabalho e criação**.
+
+### Resumo da Aula
+
+- A **sociedade em rede** organiza a vida contemporânea.
+- Redes alteram **socialização** e poder.
+- Trazem **oportunidades e desafios**.
+
+### Próxima Aula
+
+- **Aula 35:** Cultura, diversidade e tecnologia — Parte 1.

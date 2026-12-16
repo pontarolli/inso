@@ -1,0 +1,150 @@
+# Semana 04 — Sociedade da Informação · Algoritmos e a Vida Social: Parte 1 {#sec-s04}
+
+::: {.callout-note title="Nesta semana"}
+- **Aula 7:** Sociedade da Informação
+- **Aula 8:** Algoritmos e a Vida Social: Parte 1
+:::
+
+## Aula 7 — Sociedade da Informação
+
+### Objetivos da Aula
+
+- Definir **Sociedade da Informação**.
+- Identificar as **mudanças** trazidas pela informática.
+- Refletir sobre **inclusão e exclusão** digital.
+
+### O que é a Sociedade da Informação?
+
+- Sociedade em que a **informação** é o principal recurso.
+- O trabalho e a economia passam a depender do **conhecimento**.
+- Surge com a difusão da **informática e das redes**.
+
+### Da Indústria à Informação
+
+- Sociedade **agrícola** → sociedade **industrial** → sociedade da **informação**.
+- O valor migra do produto físico para o **dado e o conhecimento**.
+- Cresce a importância de **computadores e telecomunicações**.
+
+### Tecnologias-Chave
+
+- Computação pessoal e software.
+- Redes de computadores e internet.
+- Bancos de dados e sistemas de informação.
+- Celulares e dispositivos móveis.
+
+### Transformações Sociais
+
+- Novo jeito de **trabalhar, estudar e consumir**.
+- Informação **abundante e instantânea**.
+- Serviços digitais: banco, governo, saúde, educação.
+
+### A Revolução da Informática
+
+- Dados passam a circular em **velocidade e escala** inéditas.
+- Automatização de tarefas e **novas profissões**.
+- Dependência crescente de **sistemas digitais**.
+
+### Inclusão e Exclusão Digital
+
+- O acesso não é igual para **todos**.
+- Exclusão digital = falta de acesso a **rede, dispositivos e capacitação**.
+- A exclusão digital aprofunda desigualdades **sociais e econômicas**.
+
+::: {.callout-note}
+Estar "conectado" não basta: a **capacitação** para usar a informação criticamente é parte da verdadeira inclusão digital.
+:::
+
+### Desafios da Sociedade da Informação
+
+- **Desigualdade** de acesso e de qualidade de conexão.
+- **Privacidade** e uso de dados pessoais.
+- **Desinformação** e sobrecarga de informação.
+
+### Resumo da Aula
+
+- Na Sociedade da Informação, o **conhecimento** é central.
+- A informática **transformou** trabalho, cultura e serviços.
+- A **exclusão digital** é um dos maiores desafios.
+
+### Atividade Rápida
+
+- Liste **três serviços** que hoje dependem da internet.
+- Discuta: o que acontece com quem **não tem acesso**?
+
+### Referências
+
+- CASTELLS, M. *A sociedade em rede*. São Paulo: Paz e Terra.
+- GIDDENS, A.; SUTTON, P. W. *Sociologia*. 6. ed. Porto Alegre: Penso, 2012.
+
+### Próxima Aula
+
+- **Aula 08:** Algoritmos e a vida social — Parte 1.
+
+## Aula 8 — Algoritmos e a Vida Social: Parte 1
+
+### Objetivos da Aula
+
+- Entender o que é um **algoritmo**.
+- Perceber como os algoritmos **influenciam** decisões.
+- Reconhecer algoritmos no **cotidiano**.
+
+### O que é um Algoritmo?
+
+- Sequência **ordenada de passos** para resolver um problema.
+- Não é só computador: uma receita é um algoritmo.
+- Todo programa de computador é feito de **algoritmos**.
+
+### Algoritmos no Cotidiano
+
+- Organizar a fila de um banco.
+- Calcular a rota de um aplicativo de transporte.
+- Sugerir vídeos e músicas nas plataformas.
+- Decidir um limite de crédito.
+
+### Algoritmos e Decisões
+
+- Algoritmos **decidem** o que vemos, ouvimos e compramos.
+- Definem preços, rotas, seguros e crédito.
+- Essas decisões afetam **pessoas reais**.
+
+### Algoritmos e Escolhas Humanas
+
+- Todo algoritmo é feito por **pessoas**.
+- Reflete **escolhas e valores** de quem o programa.
+- Não é **neutro**: pode reproduzir preconceitos.
+
+### A Caixa-Preta
+
+- Muitas vezes não sabemos **como** o algoritmo decide.
+- Essa opacidade dificulta **questionar** resultados.
+- Surge o direito à **explicação** das decisões automáticas.
+
+::: {.callout-note}
+Quando um algoritmo decide por você, ele **não é neutro**: alguém definiu suas regras e seus objetivos.
+:::
+
+### Algoritmos e Atenção
+
+- Plataformas usam algoritmos para **prender a atenção**.
+- Quanto mais tempo conectado, mais dados e **publicidade**.
+- A atenção se torna um **recurso disputado**.
+
+### Resumo da Aula
+
+- Algoritmo é uma **sequência de passos** para resolver problemas.
+- Eles **influenciam** decisões sociais e individuais.
+- Não são neutros: carregam **escolhas humanas**.
+
+### Atividade Rápida
+
+- Liste **três** algoritmos que você usa sem perceber.
+- Escolha um e explique **como** ele toma decisões.
+
+### Referências
+
+- CASTELLS, M. *A sociedade em rede*. São Paulo: Paz e Terra.
+- Documentários e vídeos sobre algoritmos e atenção (YouTube).
+
+### Próxima Aula
+
+- **Aula 09:** Algoritmos e a vida social — Parte 2.

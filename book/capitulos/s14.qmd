@@ -1,0 +1,124 @@
+# Semana 14 — Uberização e Plataformização do Trabalho · Precarização e Novas Formas de Gestão {#sec-s14}
+
+::: {.callout-note title="Nesta semana"}
+- **Aula 27:** Uberização e Plataformização do Trabalho
+- **Aula 28:** Precarização e Novas Formas de Gestão
+:::
+
+## Aula 27 — Uberização e Plataformização do Trabalho
+
+### Objetivos da Aula
+
+- Definir **uberização** e **plataformização**.
+- Entender o papel do **algoritmo** na gestão do trabalho.
+- Refletir sobre **direitos** nessas novas relações.
+
+### O que é Uberização?
+
+- Trabalho **mediado por aplicativos**.
+- O trabalhador é tratado como **"parceiro"**, não empregado.
+- Sem vínculo formal, sem **garantias** trabalhistas.
+
+### Plataformização
+
+- **Plataformas digitais** organizam o trabalho.
+- Elas conectam demanda e **trabalhadores**.
+- Exemplos: entregas, transporte, limpeza, tarefas online.
+
+### Gestão por Algoritmo
+
+- O **algoritmo** distribui tarefas e avalia desempenho.
+- Define preços, rotas e **"notas"** do trabalhador.
+- Não há **chefe humano** — a gestão é automática.
+
+### Como o Trabalhador é Controlado
+
+- **Notas** e avaliações dos clientes.
+- **Metas** e incentivos.
+- Suspensão **automática** por baixo desempenho.
+
+::: {.callout-note}
+"Flexibilidade" de horário pode esconder **jornadas exaustivas** e ausência de **proteção social**.
+:::
+
+### Riscos e Desafios
+
+- Jornadas **longas** sem garantias.
+- Sem **férias, FGTS ou previdência** garantidos.
+- **Riscos** físicos no trabalho.
+- Isolamento e **falta de representação**.
+
+### Debates Atuais
+
+- O vínculo deve ser **reconhecido**?
+- Como **regulamentar** o trabalho por plataformas?
+- Qual o papel dos **sindicatos** e das leis?
+
+### Resumo da Aula
+
+- Uberização e plataformização **mudam** o trabalho.
+- O algoritmo passa a **gerenciar** pessoas.
+- Direitos e proteção são o **centro do debate**.
+
+### Próxima Aula
+
+- **Aula 28:** Precarização e novas formas de gestão.
+
+## Aula 28 — Precarização e Novas Formas de Gestão
+
+### Objetivos da Aula
+
+- Compreender o conceito de **precarização** do trabalho.
+- Entender a **gestão algorítmica**.
+- Refletir sobre **saúde** e **direitos** do trabalhador.
+
+### O que é Precarização?
+
+- Perda de **direitos e garantias** do trabalho.
+- Empregos **instáveis**, mal remunerados e sem proteção.
+- Transferência de **riscos** para o trabalhador.
+
+### Como a Precarização Cresce
+
+- Contratos **informais** e temporários.
+- Terceirização e **"pejotização"**.
+- Trabalho por **aplicativos** sem vínculo.
+
+### Gestão Algorítmica
+
+- Decisões sobre trabalho tomadas por **algoritmos**.
+- Ex.: bancos, trens, restaurantes.
+- Vigilância **constante** e avaliação automática.
+
+### Efeitos no Trabalhador
+
+- Insegurança e **medo de perder** a renda.
+- **Adoecimento** mental (ansiedade, esgotamento).
+- Perda de **autonomia** e de voz.
+
+::: {.callout-note}
+Gestão sem **transparência** e sem **diálogo** tende a aumentar a pressão e reduzir a dignidade no trabalho.
+:::
+
+### Novas Formas de Gestão
+
+- Metas automáticas e **gamificação**.
+- Monitoramento em **tempo real**.
+- Avaliações por **clientes** e por algoritmos.
+
+### Caminhos de Proteção
+
+- **Regulamentação** do trabalho digital.
+- **Transparência** dos algoritmos de gestão.
+- Fortalecimento da **representação** coletiva.
+- Saúde e **segurança** no trabalho.
+
+### Resumo da Aula
+
+- Precarização = perda de **direitos** e estabilidade.
+- A **gestão algorítmica** intensifica o controle.
+- É preciso **regulamentar** e proteger o trabalhador.
+
+### Próxima Aula
+
+- **Aula 29:** Documentário "Vidas Entregues" — exibição e debate.

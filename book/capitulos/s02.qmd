@@ -1,0 +1,150 @@
+# Semana 02 — Introdução à Comunicação e à Sociedade · História da Comunicação: Parte 1 {#sec-s02}
+
+::: {.callout-note title="Nesta semana"}
+- **Aula 3:** Introdução à Comunicação e à Sociedade
+- **Aula 4:** História da Comunicação: Parte 1
+:::
+
+## Aula 3 — Introdução à Comunicação e à Sociedade
+
+### Objetivos da Aula
+
+- Entender a **comunicação** como base da vida social.
+- Conhecer os **elementos** do processo comunicativo.
+- Refletir sobre a comunicação na **era digital**.
+
+### O que é Comunicação?
+
+- Processo de **transmitir e trocar informações**.
+- É a base da **convivência humana** e da cultura.
+- Sem comunicação não há **sociedade**.
+
+### Elementos da Comunicação
+
+- **Emissor:** quem envia a mensagem.
+- **Mensagem:** o conteúdo transmitido.
+- **Canal:** o meio (voz, texto, rede).
+- **Receptor:** quem recebe.
+- **Código:** o conjunto de sinais (idioma, imagens).
+- **Contexto:** as circunstâncias da troca.
+
+### A Comunicação nos Une
+
+- Compartilhar significados cria **identidade coletiva**.
+- A linguagem organiza o **pensamento** e a **cultura**.
+- Sociedades complexas dependem de **comunicação ampliada**.
+
+### Da Fala às Redes
+
+- Comunicação **face a face** (presencial).
+- Comunicação **de massa** (rádio, TV, jornal).
+- Comunicação **em rede** (internet, redes sociais).
+- Cada etapa amplia o **alcance** — e os **desafios**.
+
+### Comunicação em Rede
+
+- Mensagens circulam de **muitos para muitos**.
+- Instantaneidade e **alcance global**.
+- Novos atores: influenciadores, algoritmos, plataformas.
+
+::: {.callout-note}
+A internet não eliminou os antigos meios: ela **integra** rádio, TV e imprensa em um mesmo ambiente digital.
+:::
+
+### Ruído e Desinformação
+
+- Todo processo comunicativo pode sofrer **ruídos**.
+- No ambiente digital, o ruído cresce com **fake news**.
+- É preciso desenvolver **leitura crítica** da informação.
+
+### Resumo da Aula
+
+- Comunicação é a **base da sociedade**.
+- Tem **emissor, mensagem, canal, receptor, código** e **contexto**.
+- A era digital transformou **quem comunica e como**.
+
+### Atividade Rápida
+
+- Descreva uma conversa identificando **todos os elementos** da comunicação.
+- Liste **duas vantagens** e **dois riscos** da comunicação em rede.
+
+### Referências
+
+- GIDDENS, A.; SUTTON, P. W. *Sociologia*. 6. ed. Porto Alegre: Penso, 2012.
+- LEMOS, R.; DI FELICE, M. *A vida em rede*. Campinas: Papirus 7 Mares, 2019.
+
+### Próxima Aula
+
+- **Aula 04:** História da comunicação — Parte 1.
+
+## Aula 4 — História da Comunicação: Parte 1
+
+### Objetivos da Aula
+
+- Conhecer as **origens** da comunicação humana.
+- Acompanhar a evolução dos **meios de comunicação**.
+- Relacionar cada meio a uma **mudança social**.
+
+### Pré-História: a linguagem
+
+- A **fala** surge como primeiro grande meio de comunicação.
+- Permite **cooperar**, ensinar e transmitir cultura.
+- O conhecimento passa a ser **compartilhado**, não apenas individual.
+
+### A Escrita
+
+- Nasce na **Mesopotâmia** (~3000 a.C.) com a escrita cuneiforme.
+- Surge da necessidade de **registrar** comércio e impostos.
+- Permite armazenar informação **sem depender da memória**.
+
+### Escrita e Sociedade
+
+- Cria a figura do **escriba** e da burocracia.
+- Leva à separação entre **quem escreve** e **quem só recebe**.
+- Conhecimento escrito **dura gerações**.
+
+### A Prensa de Gutenberg
+
+- **Tipos móveis** (~1440) tornam a impressão mais rápida e barata.
+- Livros deixam de ser **privilégio** de poucos.
+- Impulsiona a **difusão do conhecimento** e da leitura.
+
+### Impactos da Prensa
+
+- Reforma religiosa, ciência e imprensa moderna.
+- Padronização de **idiomas** e circulação de ideias.
+- Primeiro grande passo para uma **sociedade da informação**.
+
+::: {.callout-note}
+Cada meio de comunicação **reorganiza** a sociedade: muda quem tem acesso à informação e como o poder se distribui.
+:::
+
+### Linha do Tempo (Parte 1)
+
+| Período | Meio | Impacto |
+|———|——|———|
+| Pré-história | Fala | Cooperação e cultura |
+| Antiguidade | Escrita | Registro e burocracia |
+| 1440 | Prensa | Difusão em massa |
+| Século XIX | Telégrafo | Comunicação à distância |
+| Século XX | Rádio e TV | Comunicação de massa |
+
+### Resumo da Aula
+
+- Fala, escrita e prensa **ampliaram** a comunicação.
+- Cada etapa reduziu barreiras de **tempo e espaço**.
+- O acesso à informação **transforma** a sociedade.
+
+### Atividade Rápida
+
+- Escolha um meio da linha do tempo e explique **o que ele mudou**.
+- Compare: **antes e depois** da prensa para a sociedade.
+
+### Referências
+
+- GIDDENS, A.; SUTTON, P. W. *Sociologia*. 6. ed. Porto Alegre: Penso, 2012.
+- BRIGGS, A.; BURKE, P. *Uma história social da mídia*.
+
+### Próxima Aula
+
+- **Aula 05:** História da comunicação — Parte 2.

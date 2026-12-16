@@ -1,0 +1,11 @@
+# Apresentação {.unnumbered}
+
+Este é o livro da disciplina **Informática e Sociedade** do Técnico em Redes de
+Computadores do IFSP Boituva. Cada capítulo corresponde a uma **semana** do
+cronograma e reúne o conteúdo das duas aulas daquela semana. As semanas de
+avaliação não têm capítulo.
+
+> O conteúdo veio dos slides usados até 2026 (convertidos para o formato de
+> livro em 16/12/2026). Diagramas que existiam só nos slides (TikZ) não
+> aparecem aqui.
+
