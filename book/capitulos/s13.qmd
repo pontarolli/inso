@@ -99,7 +99,7 @@ Bem-estar digital é **autonomia**: você decide **quando** e **por quê** usar 
 ### Antigas x Novas Formas
 
 | Antes | Agora |
-|——-|——-|
+|-------|-------|
 | Carteira, horário fixo | Contratos flexíveis |
 | Local fixo | Trabalho remoto |
 | Uma carreira | Vários trabalhos |

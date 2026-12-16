@@ -71,7 +71,7 @@ Argumentar é **defender uma ideia** com **razões** — não basta dar opinião
 ### As Revoluções Industriais
 
 | Revolução | Marco |
-|———--|——-|
+|-----------|-------|
 | 1ª | Máquina a vapor e mecanização |
 | 2ª | Eletricidade e produção em massa |
 | 3ª | Informática e automação |

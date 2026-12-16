@@ -116,7 +116,7 @@ A disciplina é **articuladora**: conecta os conhecimentos de Sociologia à form
 ### Exemplos de Transformação
 
 | Tecnologia | Mudança social |
-|————|—————-|
+|------------|----------------|
 | Escrita | Memória e registros duradouros |
 | Prensa | Difusão do conhecimento |
 | Internet | Comunicação global em tempo real |

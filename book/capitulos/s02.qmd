@@ -122,7 +122,7 @@ Cada meio de comunicação **reorganiza** a sociedade: muda quem tem acesso à i
 ### Linha do Tempo (Parte 1)
 
 | Período | Meio | Impacto |
-|———|——|———|
+|---------|------|---------|
 | Pré-história | Fala | Cooperação e cultura |
 | Antiguidade | Escrita | Registro e burocracia |
 | 1440 | Prensa | Difusão em massa |

@@ -46,7 +46,7 @@
 ### Linha do Tempo (Parte 2)
 
 | Ano | Invenção | Impacto |
-|—--|———-|———|
+|-----|----------|---------|
 | 1837 | Telégrafo | Mensagens a longa distância |
 | 1876 | Telefone | Voz por fio |
 | 1920s | Rádio | Comunicação de massa |
@@ -112,7 +112,7 @@ A internet **não substituiu** os meios anteriores: rádio, TV e telefone passar
 ### Exemplos
 
 | Letra | Código |
-|——-|——--|
+|-------|--------|
 | A | · – |
 | B | – · · · |
 | S | · · · |

@@ -41,7 +41,7 @@
 ### IA nas Áreas do Conhecimento
 
 | Área | Uso de IA |
-|——|———--|
+|------|-----------|
 | Saúde | Diagnóstico por imagem |
 | Agricultura | Previsão de safra |
 | Educação | Tutores personalizados |
